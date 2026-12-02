@@ -83,7 +83,7 @@ html, body {
 
 .menu-lateral h2 {
     font-size: 1rem;
-    color: #f39c12;
+    color: #d8110a;
     margin-bottom: 18px;
     border-bottom: 1px solid #444444;
     padding-bottom: 8px;
@@ -125,7 +125,7 @@ html, body {
 .contenido-central {
     /* Ocupa el 80% restante del ancho junto al menú lateral */
     width: 80%;
-    background-color: #d3d3d3; /* Gris claro de fondo */
+    background-color: #252526; /* Gris claro de fondo */
     padding: 25px;
     /* Flexbox para que el contenedor de cajas se estire ocupando todo el alto */
     display: flex;
