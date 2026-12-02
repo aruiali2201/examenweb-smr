@@ -30,7 +30,7 @@ html, body {
     left: 0;
     width: 100%;
     height: 60px; /* Altura fija controlada para calcular el margen inferior del contenido */
-    background-color: #333333;
+    background-color: #4f0e42;
     color: #ffffff;
     /* Flexbox para centrar el título tanto horizontal (justify-content) 
        como verticalmente (align-items) */
@@ -274,7 +274,7 @@ thead th {
     width: 100%;
     height: 50px; /* Coincide con el margin-bottom del .contenedor-principal */
     /* Degradado lineal horizontal de gris oscuro a gris claro */
-    background: linear-gradient(to right, #222222, #999999);
+    background: linear-gradient(to right, #130231, #c9770c);
     color: #ffffff;
     display: flex;
     justify-content: center;
