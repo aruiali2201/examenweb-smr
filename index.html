@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento: indica al navegador que usamos el estándar HTML5 -->
+<html lang="es">
+<!-- Elemento raíz del documento con el atributo lang="es" para indicar que el idioma es español -->
+
+<head>
+    <!-- Sección de metadatos y configuración interna de la página (no visible directamente) -->
+    <meta charset="UTF-8">
+    <!-- Define la codificación de caracteres UTF-8 para mostrar correctamente tildes y la letra ñ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configura la vista para que se adapte correctamente al ancho de diferentes pantallas -->
+    <title>Examen AW - Carnaval de Cádiz</title>
+    <!-- Título que aparece en la pestaña del navegador -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <!-- Enlace mediante ruta relativa a nuestra hoja de estilos externa CSS3 -->
+</head>
+
+<body>
+    <!-- Cuerpo del documento: contiene todo el contenido visible de la página web -->
+
+    <!-- ===================================================================== -->
+    <!-- CABECERA FIJA SUPERIOR                                                -->
+    <!-- ===================================================================== -->
+    <header class="cabecera-fija">
+        <!-- Etiqueta semántica header para el encabezado principal -->
+        <h1>Examen AW — Abel Ruiz Alías</h1>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- CONTENEDOR PRINCIPAL (MENÚ LATERAL 20% + ZONA CENTRAL 80%)            -->
+    <!-- ===================================================================== -->
+    <div class="contenedor-principal">
+        
+        <!-- MENÚ DE NAVEGACIÓN IZQUIERDO (20% DE ANCHO) -->
+        <nav class="menu-lateral">
+            <!-- Etiqueta semántica nav destinada a los enlaces de navegación -->
+            <h2>ENLACES con hover:</h2>
+            <ul>
+                <!-- Lista desordenada para estructurar los enlaces del menú -->
+                <li><a href="https://www.cadiz.es/" target="_blank" rel="noopener noreferrer">Carnaval Cádiz</a></li>
+                <li><a href="https://www.google.es/" target="_blank" rel="noopener noreferrer">Google</a></li>
+                <!-- Sustituye el '#' por el enlace real a tu carpeta compartida de Google Drive -->
+                <li><a href="#" target="_blank" rel="noopener noreferrer">Mi Google Drive</a></li>
+                <!-- Enlace interno mediante ruta relativa a la segunda página del sitio -->
+                <li><a href="agrupaciones.html">Agrupaciones (2ª web)</a></li>
+            </ul>
+        </nav>
+
+        <!-- ZONA DE CONTENIDO CENTRAL (80% DE ANCHO) -->
+        <main class="contenido-central">
+            <!-- Etiqueta semántica main para el contenido principal de la página -->
+            
+            <!-- Contenedor Flexbox que alinea las 3 tarjetas en horizontal -->
+            <div class="contenedor-cajas">
+
+                <!-- --------------------------------------------------------- -->
+                <!-- CAJA 1: HISTORIA Y ORIGEN                                 -->
+                <!-- --------------------------------------------------------- -->
+                <article class="caja">
+                    <!-- Etiqueta semántica article para bloques de contenido independientes -->
+                    <h3>Caja Izquierda</h3>
+                    
+                    <div class="cuerpo-caja">
+                        <p>
+                            El Carnaval de Cádiz es uno de los más famosos de España y del mundo, 
+                            declarado Fiesta de Interés Turístico Internacional. Sus orígenes se remontan 
+                            al siglo XVI, cuando Cádiz era uno de los puertos más importantes del Imperio 
+                            español y recibía influencias comerciales y culturales de Venecia y Génova.
+                        </p>
+                        <p>
+                            Hoy en día destaca por el ingenio, la crítica social y el humor de sus 
+                            agrupaciones (chirigotas, comparsas, coros y cuartetos) en el Gran Teatro 
+                            Falla y en las calles del casco antiguo.
+                        </p>
+                    </div>
+
+                    <!-- Pie inferior propio dentro de la Caja 1 -->
+                    <div class="pie-caja">Pie de caja 1</div>
+                </article>
+
+                <!-- --------------------------------------------------------- -->
+                <!-- CAJA 2: IMAGEN GRAN TEATRO FALLA                          -->
+                <!-- --------------------------------------------------------- -->
+                <article class="caja">
+                    <h3>Caja Centro</h3>
+                    
+                    <div class="cuerpo-caja cuerpo-imagen">
+                        <!-- Imagen cargada mediante ruta relativa desde la carpeta img/ -->
+                        <img src="img/Gran_Teatro_Falla.jpg" alt="Fachada del Gran Teatro Falla de Cádiz">
+                    </div>
+
+                    <!-- Pie inferior propio dentro de la Caja 2 -->
+                    <div class="pie-caja">Gran Teatro Falla</div>
+                </article>
+
+                <!-- --------------------------------------------------------- -->
+                <!-- CAJA 3: TABLA DE HORARIOS Y AGRUPACIONES                  -->
+                <!-- --------------------------------------------------------- -->
+                <article class="caja">
+                    <h3>Tablas</h3>
+                    
+                    <div class="cuerpo-caja cuerpo-tabla">
+                        <!-- Estructura de tabla HTML5 de 5 columnas y 4 filas -->
+                        <table>
+                            <!-- Fila 1: Encabezados de los días de la semana -->
+                            <thead>
+                                <tr>
+                                    <!-- Se aplica la clase 'destacado-lunes' para resaltar la primera columna -->
+                                    <th class="destacado-lunes">Lun</th>
+                                    <th>Mar</th>
+                                    <th>Mié</th>
+                                    <th>Jue</th>
+                                    <th>Vie</th>
+                                </tr>
+                            </thead>
+                            
+                            <!-- Cuerpo principal de la tabla -->
+                            <tbody>
+                                <!-- Fila 2: Modalidades de agrupaciones -->
+                                <tr>
+                                    <td class="destacado-lunes">Coros</td>
+                                    <td>Comp.</td>
+                                    <td>Chirig.</td>
+                                    <td>Cuart.</td>
+                                    <td>Final</td>
+                                </tr>
+                                <!-- Fila 3: Horarios de comienzo -->
+                                <tr>
+                                    <td class="destacado-lunes">20:00</td>
+                                    <td>20:30</td>
+                                    <td>20:30</td>
+                                    <td>21:00</td>
+                                    <td>22:00</td>
+                                </tr>
+                            </tbody>
+
+                            <!-- Pie de tabla con celda combinada -->
+                            <tfoot>
+                                <tr>
+                                    <!-- colspan="5" une las 5 columnas en una sola celda centrada -->
+                                    <td colspan="5" class="pie-tabla">Pie de tabla combinado (colspan="5")</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+
+                    <!-- Pie inferior propio dentro de la Caja 3 -->
+                    <div class="pie-caja">Pie de caja 3</div>
+                </article>
+
+            </div> <!-- Fin de .contenedor-cajas -->
+        </main> <!-- Fin de .contenido-central -->
+
+    </div> <!-- Fin de .contenedor-principal -->
+
+    <!-- ===================================================================== -->
+    <!-- PIE DE PÁGINA FIJO INFERIOR CON DEGRADADO LINEAL                      -->
+    <!-- ===================================================================== -->
+    <footer class="pie-fijo">
+        <!-- Etiqueta semántica footer para el cierre de la página -->
+        <p>PIE FIJO CON GRADIENTE LINEAL DE COLOR</p>
+    </footer>
+
+</body>
+</html>

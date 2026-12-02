@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- Declaración del estándar HTML5 para el navegador -->
+<html lang="es">
+<!-- Elemento raíz del documento configurado en español (es) -->
+
+<head>
+    <!-- Metadatos y enlaces externos que no se muestran en el cuerpo de la página -->
+    <meta charset="UTF-8">
+    <!-- Codificación UTF-8 para representar tildes, eñes y símbolos sin errores -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Ajuste de escala inicial para dispositivos móviles (necesario para nuestras @media queries) -->
+    <title>Agrupaciones - Carnaval de Cádiz</title>
+    <!-- Título específico de esta segunda página en la pestaña del navegador -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <!-- Reutilización de la misma hoja de estilos externa CSS3 mediante ruta relativa -->
+</head>
+
+<body>
+    <!-- Contenido visible de la segunda página web -->
+
+    <!-- ===================================================================== -->
+    <!-- CABECERA FIJA SUPERIOR (Idéntica a index.html)                        -->
+    <!-- ===================================================================== -->
+    <header class="cabecera-fija">
+        <!-- Mantiene el título y el nombre del alumno anclados en la parte superior -->
+        <h1>Examen AW — Abel Ruiz Alías</h1>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- CONTENEDOR PRINCIPAL (MENÚ LATERAL 20% + ZONA CENTRAL 80%)            -->
+    <!-- ===================================================================== -->
+    <div class="contenedor-principal">
+        
+        <!-- MENÚ DE NAVEGACIÓN IZQUIERDO (20% DE ANCHO) -->
+        <nav class="menu-lateral">
+            <h2>ENLACES con hover:</h2>
+            <ul>
+                <!-- Enlace externo a la web oficial de Cádiz -->
+                <li><a href="https://www.cadiz.es/" target="_blank" rel="noopener noreferrer">Carnaval Cádiz</a></li>
+                <!-- Enlace externo al buscador Google -->
+                <li><a href="https://www.google.es/" target="_blank" rel="noopener noreferrer">Google</a></li>
+                <!-- Enlace a tu carpeta compartida de Google Drive (recuerda poner tu URL) -->
+                <li><a href="#" target="_blank" rel="noopener noreferrer">Mi Google Drive</a></li>
+                <!-- Enlace de vuelta a la página principal mediante ruta relativa -->
+                <li><a href="index.html">Inicio (1ª web)</a></li>
+            </ul>
+        </nav>
+
+        <!-- ZONA DE CONTENIDO CENTRAL (80% DE ANCHO) -->
+        <main class="contenido-central">
+            
+            <!-- Contenedor Flexbox que distribuye las 3 cajas horizontalmente -->
+            <div class="contenedor-cajas">
+
+                <!-- --------------------------------------------------------- -->
+                <!-- CAJA 1: CHIRIGOTAS                                        -->
+                <!-- --------------------------------------------------------- -->
+                <article class="caja">
+                    <!-- Título de la primera caja -->
+                    <h3>Chirigotas</h3>
+                    
+                    <div class="cuerpo-caja">
+                        <p>
+                            Las <strong>chirigotas</strong> son la modalidad más humorística, satírica y 
+                            desenfadada del Carnaval de Cádiz. Sus repertorios buscan provocar la risa 
+                            constante mediante la ironía, el doble sentido y la crítica social.
+                        </p>
+                        <p>
+                            Están formadas por un máximo de 12 componentes acompañados de guitarra, caja 
+                            y bombo, destacando especialmente por la chispa de sus cuplés y sus estribillos 
+                            pegadizos que corea todo el teatro.
+                        </p>
+                    </div>
+
+                    <!-- Pie inferior propio de la Caja 1 -->
+                    <div class="pie-caja">Humor y Crítica Social</div>
+                </article>
+
+                <!-- --------------------------------------------------------- -->
+                <!-- CAJA 2: COMPARSAS                                         -->
+                <!-- --------------------------------------------------------- -->
+                <article class="caja">
+                    <!-- Título de la segunda caja -->
+                    <h3>Comparsas</h3>
+                    
+                    <div class="cuerpo-caja">
+                        <p>
+                            Las <strong>comparsas</strong> representan la vertiente más poética, reivindicativa 
+                            y musical de la fiesta. Sus letras abordan temas profundos, sentimientos y 
+                            denuncias sociales con un tono serio y emocionante.
+                        </p>
+                        <p>
+                            Cuentan con hasta 15 integrantes y destacan por su cuidada polifonía vocal, 
+                            guitarras, bandurrias y pitos de caña, ofreciendo pasodobles de gran complejidad 
+                            armónica y puesta en escena.
+                        </p>
+                    </div>
+
+                    <!-- Pie inferior propio de la Caja 2 -->
+                    <div class="pie-caja">Poesía y Pasodobles</div>
+                </article>
+
+                <!-- --------------------------------------------------------- -->
+                <!-- CAJA 3: COROS Y CUARTETOS                                 -->
+                <!-- --------------------------------------------------------- -->
+                <article class="caja">
+                    <!-- Título de la tercera caja -->
+                    <h3>Coros y Cuartetos</h3>
+                    
+                    <div class="cuerpo-caja">
+                        <p>
+                            Los <strong>coros</strong> son las agrupaciones más numerosas (hasta 45 miembros) 
+                            y tradicionales. Cantan en bateas por las calles y destacan por su orquesta de 
+                            pulso y púa y su ritmo característico: el tango gaditano.
+                        </p>
+                        <p>
+                            Los <strong>cuartetos</strong>, compuestos por entre 3 y 5 personas, basan su 
+                            actuación en la parodia teatral, la improvisación y el ingenio rápido, 
+                            acompañándose únicamente de claves y pitos.
+                        </p>
+                    </div>
+
+                    <!-- Pie inferior propio de la Caja 3 -->
+                    <div class="pie-caja">Tradición y Parodia</div>
+                </article>
+
+            </div> <!-- Fin de .contenedor-cajas -->
+        </main> <!-- Fin de .contenido-central -->
+
+    </div> <!-- Fin de .contenedor-principal -->
+
+    <!-- ===================================================================== -->
+    <!-- PIE DE PÁGINA FIJO INFERIOR CON DEGRADADO LINEAL (Idéntico a index)   -->
+    <!-- ===================================================================== -->
+    <footer class="pie-fijo">
+        <p>PIE FIJO CON GRADIENTE LINEAL DE COLOR</p>
+    </footer>
+
+</body>
+</html>
