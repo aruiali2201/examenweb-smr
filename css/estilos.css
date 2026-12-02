@@ -286,59 +286,7 @@ thead th {
     z-index: 1000;
 }
 
-/* ==========================================================================
-   ESTILO ESPECIAL Y ANIMACIÓN PARA LA TARJETA DE COMPARSAS
-   ========================================================================== */
 
-/* Estado normal por defecto de la tarjeta de Comparsas */
-.caja-comparsas {
-    /* Fondo rojo oscuro solicitado (#660000) que sustituye al gris (#2b2b2b) de .caja */
-    background-color: #660000;
-}
-
-/* Definición de la animación @keyframes 'parpadeo-comparsas'.
-   Repartimos los 2 segundos totales en 6 pasos clave para lograr exactamente
-   3 apariciones en rojo chillón (#ff0000) y 3 desapariciones (opacity: 0) */
-@keyframes parpadeo-comparsas {
-    0% {
-        background-color: #ff0000; /* 1ª aparición en rojo chillón */
-        opacity: 1;                /* Totalmente visible */
-    }
-    16% {
-        background-color: #ff0000;
-        opacity: 0;                /* 1ª desaparición (invisible) */
-    }
-    33% {
-        background-color: #ff0000; /* 2ª aparición en rojo chillón */
-        opacity: 1;
-    }
-    50% {
-        background-color: #ff0000;
-        opacity: 0;                /* 2ª desaparición (invisible) */
-    }
-    68% {
-        background-color: #ff0000; /* 3ª aparición en rojo chillón */
-        opacity: 1;
-    }
-    100% {
-        background-color: #ff0000;
-        opacity: 0;                /* 3ª desaparición final: se queda invisible */
-    }
-}
-
-/* Pseudo-clase :hover que dispara la animación al situar el puntero encima */
-.caja-comparsas:hover {
-    /* Propiedad abreviada animation:
-       - parpadeo-comparsas: nombre de la secuencia @keyframes definida arriba
-       - 2s: duración exacta de 2 segundos de principio a fin
-       - linear: ritmo constante en todas las transiciones
-       - 1: se ejecuta una única vez (sin repetición infinita)
-       - forwards: retiene el estado del fotograma final (100% -> opacity: 0)
-         manteniendo la caja invisible mientras el ratón siga encima.
-         En cuanto se retira el ratón, deja de aplicarse :hover y vuelve al instante
-         al fondo #660000 y opacidad 1 por defecto */
-    animation: parpadeo-comparsas 2s linear 1 forwards;
-}
 
 /* ==========================================================================
    DISEÑO RESPONSIVE: MEDIA QUERIES PARA MÓVILES (MENOS DE 768PX)
