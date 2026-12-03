@@ -1,0 +1,40 @@
+IA usada: Gemini
+Enlace: https://gemini.google.com/app
+GitHub: https://github.com/aruiali2201/examenweb-smr/tree/main
+Link de la web: https://aruiali2201.github.io/examenweb-smr/
+
+--- PROMPT 1 ---
+tengo que hacer una web del carnaval de cadiz en html5 y css3 (index.html y css/estilos.css) copiando exactamente la estructura y colores de la foto que te paso. es obligatorio que comentes todo el codigo html y css explicando cada seccion y cada regla importante porque me lo piden en el examen.
+
+te digo lo que lleva cada parte:
+- cabecera fija arriba (<header>) gris oscura con el texto centrado en blanco: Examen AW — Abel Ruiz Alías
+- pie de pagina fijo abajo (<footer>) con un linear-gradient de gris oscuro a gris claro y el texto: PIE FIJO CON GRADIENTE LINEAL DE COLOR
+- a la izquierda un menu lateral oscuro que ocupe el 20% del ancho con el titulo 'ENLACES con hover:' y una lista de enlaces con efecto :hover que pongan: Carnaval Cádiz, Google, Mi Google Drive y Agrupaciones (2ª web) (este ultimo tiene que llevar a agrupaciones.html)
+- en el centro (el otro 80%) fondo gris claro con 3 cajas en horizontal con bordes oscuros y esquinas redondeadas:
+  1. caja 1: titulo 'Caja Izquierda', texto sobre el origen e historia del carnaval de cadiz, y un pie abajo dentro de la caja que ponga 'Pie de caja 1'
+  2. caja 2: titulo 'Caja Centro', la foto img/Gran_Teatro_Falla.jpg centrada y bien ajustada sin deformarse, y abajo el pie 'Gran Teatro Falla'
+  3. caja 3: titulo 'Tablas', una tabla de 5 columnas (Lun, Mar, Mié, Jue, Vie), fila 2 (Coros, Comp., Chirig., Cuart., Final), fila 3 (20:00, 20:30, 20:30, 21:00, 22:00) y una 4ª fila combinada con colspan="5" y centrada que diga 'Pie de tabla combinado (colspan="5")'. destaca la columna de Lun con otro color de fondo. abajo de la caja pon 'Pie de caja 3'
+
+usa rutas relativas (css/estilos.css e img/Gran_Teatro_Falla.jpg)
+
+--- PROMPT 2 ---
+me falla una cosa: asegurate de que el header y el footer fijos no tapen ni el menu lateral ni las 3 cajas al bajar, y que los pies de cada caja ('Pie de caja 1', 'Gran Teatro Falla' y 'Pie de caja 3') se queden pegados abajo dentro de su caja. revisa tambien que los comentarios del css expliquen bien el flexbox y las posiciones
+
+--- PROMPT 3 ---
+ahora metele las @media queries al final de css/estilos.css para que en movil (menos de 768px) el menu lateral y las 3 cajas se pongan en una sola columna hacia abajo y no se salga nada de la pantalla. comenta tambien esto nuevo
+
+--- PROMPT 4 ---
+hazme ahora la segunda pagina agrupaciones.html enlazada al mismo css/estilos.css. tiene que tener exactamente el mismo diseño (misma cabecera fija con mi nombre, mismo menu lateral y mismo footer con degradado), pero cambiando lo de dentro de las 3 cajas para hablar de las agrupaciones del carnaval (chirigotas, comparsas, coros y cuartetos) y sus pies de caja. acuerdate de comentar todo el html nuevo
+
+--- PROMPT 5 ---
+hazme tres cambios en css/estilos.css sin borrar los comentarios:
+1. pon la cabecera fija (<header>) en morado oscuro (tipo #4a148c) y el pie fijo (<footer>) con un linear-gradient morado (por ejemplo de #311b92 a #8e24aa)
+2. dale un poco mas de margen abajo al contenedor principal porque el footer fijo me tapa los bordes de abajo de 'Pie de caja 1', 'Gran Teatro Falla' y 'Pie de caja 3'
+3. revisa lo de la imagen de la caja centro porque no me carga y me sale solo el texto alt
+
+--- PROMPT 6 ---
+en agrupaciones.html y css/estilos.css quiero cambiar solo el bloque de Comparsas (ponle una clase tipo .caja-comparsas):
+- por defecto tiene que estar en rojo oscuro (#660000)
+- cuando pase el raton por encima (:hover) tiene que hacer una animacion (@keyframes) de 2 segundos exactos (2s forwards): pasa a rojo chillon (#ff0000), desaparece (opacity: 0), vuelve a aparecer en rojo chillon, vuelve a desaparecer, vuelve a aparecer y desaparece del todo hasta que quite el raton de encima
+- cuando quite el raton vuelve a rojo oscuro
+comenta la clase en el html y los @keyframes y el :hover en el css, y pon la regla .caja-comparsas mas abajo en el css que la clase general de las cajas para que no me pise el color
